@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="53" viewBox="0 0 174 53">
+  <rect x="1" y="1" width="172" height="51" rx="9" fill="#080808" stroke="#a6a6a6" stroke-width="1.5"/>
+  <g transform="translate(12 10)">
+    <path d="M2 1.5 19 16 2 31.5Q0 30 0 27V6Q0 3 2 1.5Z" fill="#32a5f5"/>
+    <path d="M2 1.5Q3 0 5 1.2L25 12.5 19 16Z" fill="#34a853"/>
+    <path d="M19 16 25 12.5 30 15Q32 16.5 30 18L25 21Z" fill="#fbbc04"/>
+    <path d="M2 31.5 19 16 25 21 5 32Q3 33 2 31.5Z" fill="#ea4335"/>
+  </g>
+  <g fill="#fff" font-family="Arial, Helvetica, sans-serif">
+    <text x="51" y="19" font-size="10" letter-spacing=".5">DISPONÍVEL NO</text>
+    <text x="50" y="40" font-size="22" letter-spacing="-.7">Google Play</text>
+  </g>
+</svg>
