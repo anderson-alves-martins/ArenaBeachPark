@@ -47,9 +47,23 @@
 .gravae-card h2 { margin: 0 0 15px; line-height: 1; }
 .gravae-card .gravae-logo { display: block; width: 112px; height: 45px; }
 .gravae-card p { color: var(--muted); }
-.store-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; }
-.gravae-card .store-link { display: block; margin: 0; border-radius: 7px; }
-.store-link img { display: block; max-width: 100%; height: auto; }
+.store-links { display: grid; gap: 8px; width: 100%; margin-top: auto; }
+.gravae-card .store-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #c0d96a;
+  border-radius: 8px;
+  background: var(--lime);
+  color: var(--green);
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.25;
+}
+.gravae-card .store-link:hover { background: #e8ff9b; }
 @media (max-width: 1050px) { .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .quick { grid-template-columns: 1fr; } }
 </style>
@@ -85,8 +99,8 @@
   <h2 id="gravae-titulo"><img class="gravae-logo" src="gravae-logo.png" alt="Gravae" width="112" height="45"></h2>
   <p>Aqui estão os links para baixar os aplicativos de vídeos das nossas quadras.</p>
   <div class="store-links">
-    <a class="store-link" href="https://apps.apple.com/br/app/gravae/id6446604410" target="_blank" rel="noopener noreferrer"><img src="gravae-app-store.svg" alt="Baixe na App Store" width="153" height="53"></a>
-    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.gravae&amp;hl=pt_BR" target="_blank" rel="noopener noreferrer"><img src="gravae-google-play.svg" alt="Disponível no Google Play" width="174" height="53"></a>
+    <a class="store-link" href="https://apps.apple.com/br/app/gravae/id6446604410" target="_blank" rel="noopener noreferrer">Baixar na App Store</a>
+    <a class="store-link" href="https://play.google.com/store/apps/details?id=com.gravae&amp;hl=pt_BR" target="_blank" rel="noopener noreferrer">Baixar no Google Play</a>
   </div>
 </section>
 </div>
